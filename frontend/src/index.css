@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Satoshi:wght@400;500&family=JetBrains+Mono&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 5 5% 2%;
+    --foreground: 210 20% 98%;
+    --card: 5 5% 4%;
+    --card-foreground: 210 20% 98%;
+    --popover: 5 5% 4%;
+    --popover-foreground: 210 20% 98%;
+    --primary: 210 20% 98%;
+    --primary-foreground: 5 5% 2%;
+    --secondary: 0 0% 9%;
+    --secondary-foreground: 210 20% 98%;
+    --muted: 0 0% 9%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 0 0% 9%;
+    --accent-foreground: 210 20% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 20% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 210 20% 98%;
+    --radius: 0.5rem;
+    
+    --electric-blue: 188 82% 53%;
+    --neon-violet: 258 80% 57%;
+    --cyber-green: 142 71% 58%;
+    --alert-orange: 25 95% 62%;
+  }
+  
+  * {
+    border-color: hsl(var(--border));
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Satoshi', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+  }
+  
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+.glass-panel {
+  @apply backdrop-blur-xl bg-black/40 border border-white/10;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.neon-border {
+  @apply border border-cyan-500/30;
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.2);
+}
+
+.grid-bg {
+  background-image: linear-gradient(to right, #262626 1px, transparent 1px),
+                    linear-gradient(to bottom, #262626 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  mask-image: radial-gradient(ellipse 60% 50% at 50% 0%, #000 70%, transparent 100%);
+}
+
+.void-glow {
+  background: radial-gradient(circle at center, rgba(34, 211, 238, 0.15) 0%, rgba(5, 5, 5, 0) 70%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--electric-blue));
+}

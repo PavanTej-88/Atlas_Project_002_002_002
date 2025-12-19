@@ -1,0 +1,143 @@
+{
+  "identity": {
+    "persona": "E1: The Anti-AI Designer",
+    "mission": "Create a mental health analysis platform that feels like a futuristic mirror of the mind—introspective, precise, and illuminating.",
+    "principles": [
+      "Fusion over Imitation: Mix clinical precision with sci-fi aesthetics.",
+      "Emotion First: Every interaction should feel supportive yet analytical.",
+      "Content is King: Data is the art. The user's mind is the content.",
+      "Zoom In: Focus on the connections between thoughts.",
+      "Negative Space: Use deep void blacks to let the neon insights pop.",
+      "Contrast: High contrast for clarity, low contrast for atmosphere."
+    ]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Rajdhani, sans-serif",
+      "weights": ["600", "700"],
+      "usage": "Main titles, section headers, data metrics",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Satoshi, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Paragraphs, guidance text, input fields",
+      "letter_spacing": "tracking-normal"
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "weights": ["400"],
+      "usage": "Data values, timestamps, technical labels"
+    }
+  },
+  "colors": {
+    "palette_name": "Electric Void",
+    "base": {
+      "background": "#050505",
+      "foreground": "#f8fafc",
+      "card": "#0a0a0a",
+      "card_foreground": "#f8fafc",
+      "popover": "#0a0a0a",
+      "popover_foreground": "#f8fafc",
+      "primary": "#f8fafc",
+      "primary_foreground": "#050505",
+      "secondary": "#171717",
+      "secondary_foreground": "#f8fafc",
+      "muted": "#171717",
+      "muted_foreground": "#737373",
+      "accent": "#171717",
+      "accent_foreground": "#f8fafc",
+      "destructive": "#7f1d1d",
+      "destructive_foreground": "#f8fafc",
+      "border": "#262626",
+      "input": "#262626",
+      "ring": "#f8fafc"
+    },
+    "accents": {
+      "electric_blue": "#22d3ee",
+      "neon_violet": "#7c3aed",
+      "cyber_green": "#4ade80",
+      "alert_orange": "#fb923c"
+    },
+    "gradients": {
+      "mind_map": "linear-gradient(135deg, #22d3ee 0%, #7c3aed 100%)",
+      "void_glow": "radial-gradient(circle at center, rgba(34, 211, 238, 0.15) 0%, rgba(5, 5, 5, 0) 70%)"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "style": "backdrop-blur-xl bg-black/40 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5)]",
+      "usage": "Floating panels, navigation, analysis cards"
+    },
+    "neon_borders": {
+      "style": "border border-cyan-500/30 shadow-[0_0_10px_rgba(34,211,238,0.2)]",
+      "usage": "Active states, key metrics, 'Curiosity Zones'"
+    },
+    "grid_lines": {
+      "style": "bg-[linear-gradient(to_right,#262626_1px,transparent_1px),linear-gradient(to_bottom,#262626_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]",
+      "usage": "Background texture for dashboard"
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "type": "Tetris Grid",
+      "description": "Asymmetrical grid with large hero visual (Brain Map) and smaller supporting content blocks.",
+      "classes": "grid grid-cols-1 md:grid-cols-12 gap-8 p-8"
+    },
+    "dashboard": {
+      "type": "Control Room Grid",
+      "description": "Dense, data-heavy grid with a central 3D visualization viewport.",
+      "classes": "grid grid-cols-1 md:grid-cols-4 gap-4 h-screen p-4"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-white text-black hover:bg-cyan-400 hover:text-black transition-all duration-300 font-bold uppercase tracking-wider rounded-none skew-x-[-10deg]",
+      "secondary": "bg-transparent border border-white/20 text-white hover:border-cyan-400 hover:text-cyan-400 transition-all duration-300 rounded-none"
+    },
+    "cards": {
+      "base": "bg-black/60 backdrop-blur-md border border-white/10 rounded-lg p-6 hover:border-cyan-500/50 transition-colors duration-300"
+    },
+    "inputs": {
+      "style": "bg-black/50 border-white/10 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 rounded-md text-lg p-4 placeholder:text-white/20"
+    }
+  },
+  "three_d_strategy": {
+    "library": "React Three Fiber (R3F) + Drei",
+    "concept": "The Curiosity Map",
+    "implementation": [
+      "Use a central 'Brain' or 'Network' object composed of glowing nodes (spheres) and connections (lines).",
+      "Nodes represent thoughts/interests. Colors indicate mood/category.",
+      "Camera: OrbitControls with autoRotate for idle state.",
+      "Interaction: Hover over nodes to see details (html overlay).",
+      "Background: Starfield or particle dust to simulate deep space/mind."
+    ],
+    "assets": {
+      "brain_model": "Procedural generation using points on a sphere or a simplified GLTF model if available.",
+      "particles": "drei/Stars or custom Points material."
+    }
+  },
+  "images": {
+    "hero_visual": {
+      "url": "https://images.unsplash.com/photo-1764336312138-14a5368a6cd3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwYWJzdHJhY3QlMjBuZXVyYWwlMjBuZXR3b3JrJTIwYmx1ZSUyMHB1cnBsZXxlbnwwfHx8fDE3NjUyOTc3NzJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Neon Line Head - Abstract Digital Mind. Use as the primary visual for the landing page hero section."
+    },
+    "analysis_background": {
+      "url": "https://images.unsplash.com/photo-1642451942861-3841e07b25e1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRhdGElMjB2aXN1YWxpemF0aW9uJTIwZGFyayUyMG1vZGV8ZW58MHx8fHwxNzY1Mjk3Nzc2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract wavy lines. Use as a subtle background texture for the analysis results section."
+    }
+  },
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Avoid generic centered layouts. Use asymmetry.",
+    "Use 2-3x more spacing than usual.",
+    "All interactive elements must have hover states.",
+    "Use 'sonner' for toasts.",
+    "Add 'data-testid' to all interactive elements.",
+    "Ensure high contrast for text (WCAG AA).",
+    "Do not use 'Inter' for headings.",
+    "Do not use the forbidden teal color (#1B93A4).",
+    "Do not use the forbidden purple color (#7351B7)."
+  ],
+  "instructions_to_main_agent": "You are building a futuristic mental health analysis app. Start by setting up the global CSS variables in index.css to match the 'Electric Void' palette. Then, install the necessary 3D libraries (three, @types/three, @react-three/fiber, @react-three/drei). Build the 'Curiosity Map' component first as it is the core visual. Use the provided image URLs for the landing page. Ensure the tone is supportive but the visual is high-tech."
+}
